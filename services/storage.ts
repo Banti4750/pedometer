@@ -1,4 +1,4 @@
-import { DailyRecord, DEFAULT_SETTINGS, Settings } from "@/types";
+import { DailyRecord, DEFAULT_SETTINGS, Settings } from "../types";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import {
     calculateCalories,
