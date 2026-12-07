@@ -10,10 +10,10 @@ export async function checkTracker(): Promise<TrackerCheck> {
   try {
     const availableee = await Accelerometer.isAvailableAsync();
 
-    console.log("Accelerometer available:", availableee);
+    // console.log("Accelerometer available:", availableee);
     const available = await Pedometer.isAvailableAsync();
 
-    console.log("Pedometer available:", available);
+    // console.log("Pedometer available:", available);
     if (!available) return "unavailable";
 
     let permission = await Pedometer.getPermissionsAsync();
